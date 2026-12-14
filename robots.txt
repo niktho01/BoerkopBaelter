@@ -1,0 +1,9 @@
+user-agent: *
+allow: /css/
+allow: /js/
+allow: /image/
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://niktho01.github.io/BoerkopBaelter/sitemap.xml

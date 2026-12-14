@@ -387,6 +387,7 @@ footer {
   overflow: hidden;
   max-width: 130px;
   margin: 8px 0 14px;
+   justify-content: space-between;
 }
 
 select.quantityselector {

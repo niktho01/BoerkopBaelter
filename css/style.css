@@ -1,0 +1,248 @@
+:root {
+  --primary: #9A4E1C;
+  --darkbrown: #3B2314;
+  --secondary: #E2DCD3;
+  --bg: #F6F4F0;
+  --text: #1C1C1C;
+  --textlight: #555555;
+  --white: #FFFFFF;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--sans);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+topbar {
+  background: var(--bg);
+  color: var(--text);
+  padding: 8px 20px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.siteheader {
+  width: 100%;
+  background: var(--darkbrown);
+  border-bottom: 1px solid #2A180D;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  gap: 20px;
+}
+
+.headerleft {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.headerleft>a {
+  text-decoration: none;
+  color: var(--white);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+}
+
+.siteheader nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+.siteheader nav a {
+  text-decoration: none;
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.siteheader nav a:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+.icons {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.icon {
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.iconimage {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+
+.cartcount {
+  background: var(--primary);
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 1000px;
+  padding: 1px 6px;
+  margin-left: 4px;
+}
+
+.hero {
+  background: #6B3E26;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.herocontent {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.herocontent h1 {
+  font-family: var(--serif);
+  font-size: 2.3rem;
+  margin-bottom: 14px;
+}
+
+.herocontent p {
+  margin-bottom: 22px;
+}
+
+.herocontent .btn {
+  width: auto;
+  margin-right: 10px;
+}
+
+productitem a.btn,
+.btn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px 18px;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 8px;
+}
+
+.btnsec {
+  background: var(--darkbrown);
+  color: var(--white);
+}
+
+.productssection,
+.faq {
+  padding: 56px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.sectiontitle {
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+
+.sectionsubtitle {
+  font-family: var(--serif);
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 32px;
+  color: var(--textlight);
+}
+
+.productsgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.faqlist {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq .infocard {
+  text-align: left;
+}
+
+.productitem,
+.infocard {
+  background-color: var(--white);
+  border: 1px solid var(--secondary);
+  padding: 18px;
+  text-align: center;
+  position: relative;
+}
+
+.productitem a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.productbadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+.productimage {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  margin-bottom: 14px;
+}
+
+.producttitle {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: var(--text);
+}

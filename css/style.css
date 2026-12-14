@@ -108,7 +108,6 @@ img {
   border-radius: 1000px;
   padding: 6px 7px;
   margin-left: 4px;
-  align-items: center;
   line-height: 1;
 }
 
@@ -390,6 +389,7 @@ footer {
   max-width: 130px;
   margin: 8px 0 14px;
    justify-content: space-between;
+   align-items: center;
 }
 
 select.quantityselector {
@@ -402,16 +402,31 @@ select.quantityselector {
   background: var(--white);
   color: var(--primary);
   border: none;
-  padding: 8px 14px;
+  padding: 8px 0;
+flex: 0 0 38px;
   font-weight: bold;
   cursor: pointer;
+  display:inline-flex;
+  justify-content: center;
+  align-items: center;
+
 }
 
 .quantityinput {
-  width: 44px;
+  flex:1; min-width: 0;
+  padding: 0;
   text-align: center;
   border: none;
   font-size: 1rem;
+    appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.quantityinput::-webkit-inner-spin-button,
+.quantityinput::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  display: none;
+  margin: 0;
 }
 
 #kurvliste {
